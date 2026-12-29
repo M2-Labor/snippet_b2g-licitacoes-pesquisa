@@ -1,6 +1,7 @@
 # b2g-licitacoes-pesquisa
 
 [![Docs CI](https://github.com/M2-Labor/snippet_b2g-licitacoes-pesquisa/actions/workflows/ci.yml/badge.svg)](https://github.com/M2-Labor/snippet_b2g-licitacoes-pesquisa/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE) ![Docs](https://img.shields.io/badge/docs-markdown-important) ![P&D](https://img.shields.io/badge/P%26D-em%20andamento-orange)
 
 Pesquisa & Desenvolvimento sobre **automação com IA para licitações públicas
 (B2G)**: mapa do processo (Lei 14.133/2021), catálogo de oportunidades de
