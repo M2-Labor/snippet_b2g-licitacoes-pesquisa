@@ -1,5 +1,7 @@
 # b2g-licitacoes-pesquisa
 
+![Banner](assets/banner.svg)
+
 [![Docs CI](https://github.com/M2-Labor/snippet_b2g-licitacoes-pesquisa/actions/workflows/ci.yml/badge.svg)](https://github.com/M2-Labor/snippet_b2g-licitacoes-pesquisa/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE) ![Docs](https://img.shields.io/badge/docs-markdown-important) ![P&D](https://img.shields.io/badge/P%26D-em%20andamento-orange)
 
