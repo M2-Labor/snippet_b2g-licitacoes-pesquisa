@@ -10,6 +10,13 @@ automação, arquitetura proposta com RAG/agentes/HITL, riscos e MVP sugerido.
 > profissional em licitações. Nenhum resultado deve ser tratado como parecer
 > jurídico; decisões exigem revisão humana.
 
+## Em 30 segundos
+
+- **Problema:** B2G/licitações exige ler editais longos, cumprir prazos e documentar decisões com rastreabilidade.
+- **Decisão:** estruturar a investigação como P&D: fluxo da Lei 14.133/2021, oportunidades de IA/automação, arquitetura com RAG/agentes/HITL, riscos e MVP.
+- **Prova:** `prompt-deepresearch.md` pronto para gerar o relatório com fontes oficiais; escopo e entregáveis documentados.
+- **Limitação:** pesquisa ainda não executada; estudo/P&D — não é vivência nem parecer jurídico.
+
 ## Como usar
 
 1. Abra [`prompt-deepresearch.md`](prompt-deepresearch.md).
